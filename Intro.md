@@ -1,0 +1,2 @@
+This program deals with simple client-socket communication examples using Java.
+This example is a basic program in which the server receives an arithmetic expression from the client, calculates it, and returns the result.
